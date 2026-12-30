@@ -1,24 +1,28 @@
-# Data Analysis Projects
+# Hazem Hany — Data Analysis Projects
 
-A collection of my data analysis projects, organized by tool and topic.
+A structured collection of my project notebooks, original Excel dashboards and SQL database design.
+
+[🌐 View portfolio](https://hazemhany77.github.io/Portfolio/)
 
 ## Python
 
-| Project | Focus |
-| --- | --- |
-| [Customer Behavior Analysis](Python/Customer%20behavior%20analysis.ipynb) | Customer spending, campaign response, hypothesis testing and RFM analysis |
-| [Global Economic Indicators](Python/Global%20Economic%20indicators.ipynb) | GDP, inflation, unemployment, fiscal balances and other macroeconomic indicators |
-| [HR Data Analysis](Python/HR_Data.ipynb) | Compensation, workforce structure, hiring and attrition |
-| [London Housing](Python/London%20Housing.ipynb) | Housing prices, sales and geographic patterns |
-| [Used Cars](Python/Used%20cars.ipynb) | Vehicle characteristics, prices and exploratory analysis |
-| [War Economies](Python/War_Economies.ipynb) | Economic indicators and the economic effects of conflict |
+- [Customer Behavior Analysis](Python/customer-behavior/README.md) — Customer spending patterns, campaign response, purchase channels and RFM segmentation.
+- [Global Economic Indicators](Python/global-economics/README.md) — A cross-country view of GDP, GNI, inflation, unemployment, fiscal balances and public revenue.
+- [HR Data Analysis](Python/hr-data/README.md) — Explores compensation, workforce structure, performance, hiring and attrition.
+- [London Housing](Python/london-housing/README.md) — Examines housing prices, sales, geographic patterns and relationships with recorded crime.
+- [Used Cars](Python/used-cars/README.md) — Explores used vehicle prices, age, model, condition, mileage and other characteristics.
+- [War Economies](Python/war-economies/README.md) — Explores economic indicators and the economic disruption associated with conflict.
 
 ## Excel
 
-| Project | Original workbook |
-| --- | --- |
-| [US Gun Violence Analysis](Excel/gun-violence) | Pending |
-| [Olympics Analysis](Excel/olympics) | Pending |
-| [African Financial Crises](Excel/african-crises/African%20Financial%20Crises.xlsx) | Original Excel file |
+- [African Financial Crises](Excel/african-crises/README.md) — Historical macroeconomic analysis of crisis incidence, overlap, sovereign debt and regional vulnerability.
+- [120 Years of Olympic History](Excel/olympics/README.md) — Athlete participation, medal performance, event evolution and global reach across Summer and Winter Games.
+- [U.S. Gun Violence Analysis (2013–2018)](Excel/gun-violence/README.md) — Aggregate public-safety reporting trends, demographic indicators and geographic and policy comparisons.
 
-See my [featured portfolio](https://github.com/HazemHany77/Portfolio) for selected projects.
+## SQL
+
+- [ABASIM Business | Relational Database](SQL/abasim-business/README.md) — An end-to-end SQL Server database design for a trading company, covering purchasing, inventory, orders, billing and logistics.
+
+## Notes
+
+Excel pages show the original static dashboard screenshots; Python project viewers preserve available interactive Plotly charts. Large Excel workbooks are not linked unless uploaded.
