@@ -8,6 +8,10 @@ Exploratory analysis of the Brazilian Olist e-commerce dataset, integrating orde
 
 ## Original visualizations
 
+[![Revenue location map](screenshots/revenue-map.png)](https://hazemhany77.github.io/Portfolio/project.html?project=brazilian-ecommerce#chart-title-6)
+
+[Open the interactive revenue map](https://hazemhany77.github.io/Portfolio/project.html?project=brazilian-ecommerce#chart-title-6)
+
 ![Delivery, review and payment distributions](screenshots/preview.png)
 
 ## Tools & methodology
@@ -25,11 +29,12 @@ Exploratory analysis of the Brazilian Olist e-commerce dataset, integrating orde
 - The notebook identifies a weak positive association between payment value and installment count.
 - Product weight and freight value are positively associated.
 
-These are descriptive findings rather than causal estimates. Revenue is defined as item price plus freight. The source notebook contains the code for the geographic map and three large scatter plots whose saved outputs were hidden by Colab.
+These are descriptive findings rather than causal estimates. Revenue is defined as item price plus freight. The original exported Plotly revenue map is now available in the interactive viewer and as a JSON file. The plot includes 112,321 geocoded rows; 302 rows without valid coordinates remain in the original JSON but cannot be plotted. Three other large scatter plots remain hidden in the Colab notebook export.
 
 ## Project files
 
 - [Original Jupyter notebook](Brazilian%20E-commerce.ipynb) — full source code and saved notebook outputs.
+- [Original exported Plotly map JSON](brazil_revenue_map.json)
 - [Original notebook annotations](Notebook-notes.md)
 - [Interactive visualizations](https://hazemhany77.github.io/Portfolio/project.html?project=brazilian-ecommerce)
 - [Original Olist public dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)

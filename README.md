@@ -22,7 +22,7 @@ A structured collection of my project notebooks, original Excel and Power BI das
 
 ## SQL
 
-- [ABASIM Business | Relational Database](SQL/abasim-business/README.md) — An end-to-end SQL Server database design for a trading company, covering purchasing, inventory, orders, billing and logistics.
+- [Real-World Business Database](SQL/abasim-business/README.md) — An end-to-end SQL Server database design for a trading company, covering purchasing, inventory, orders, billing and logistics.
 
 ## Power BI
 

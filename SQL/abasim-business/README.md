@@ -1,4 +1,4 @@
-# ABASIM Business | Relational Database
+# Real-World Business Database
 
 **SQL · Database design & business operations**  
 An end-to-end SQL Server database design for a trading company, covering purchasing, inventory, orders, billing and logistics.
@@ -25,7 +25,7 @@ An end-to-end SQL Server database design for a trading company, covering purchas
 
 ## Business scenario
 
-- ABASIM BUSINESS is a trading company that purchases products from suppliers and sells them to customers through its online store. Each product has a unique product ID, name, description, current selling price, image, and available stock quantity. Each category has a unique category ID and category name. A category can contain many products, but each product belongs to only one category.
+- The scenario centers on a trading company that purchases products from suppliers and sells them to customers through its online store. Each product has a unique product ID, name, description, current selling price, image, and available stock quantity. Each category has a unique category ID and category name. A category can contain many products, but each product belongs to only one category.
 - Each supplier has a unique supplier ID, company name, VAT number, and headquarters address. A supplier can supply many products, but only one supplier supplies each product. Each purchase has a purchase ID, purchase date, payment method, and payment due date. Each purchase is made from one supplier and can include several products. A supplier can have many purchases. Purchase details record each product’s quantity and unit purchase price. The same product can be included in different purchases.
 - The company has two warehouses. Each warehouse has a unique warehouse number and a location. Each warehouse contains several containers. Each container has a unique container number and belongs to exactly one warehouse. The warehouse number is recorded for each container to identify its warehouse. A container can hold several products, but each product is stored in only one container.
 - Each customer has a unique customer ID, name, one address, and one or more phone numbers. A customer can place many orders, but each order belongs to one customer. Each order has a unique order ID, order date, order status, payment method, and delivery method. Each order can contain several products, and each product can appear in many orders. Order details record the quantity and selling price of each product in an order. This price stays the same even if the product’s current price changes.
