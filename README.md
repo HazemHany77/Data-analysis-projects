@@ -1,6 +1,6 @@
 # Hazem Hany — Data Analysis Projects
 
-A structured collection of my project notebooks, original Excel dashboards and SQL database design.
+A structured collection of my project notebooks, original Excel and Power BI dashboards and SQL database design.
 
 [🌐 View portfolio](https://hazemhany77.github.io/Portfolio/)
 
@@ -22,6 +22,10 @@ A structured collection of my project notebooks, original Excel dashboards and S
 ## SQL
 
 - [ABASIM Business | Relational Database](SQL/abasim-business/README.md) — An end-to-end SQL Server database design for a trading company, covering purchasing, inventory, orders, billing and logistics.
+
+## Power BI
+
+- [Sales & Profitability Analysis](Power-BI/sales-profitability/README.md) — Sales intelligence, regional margins, product and customer segmentation.
 
 ## Notes
 
