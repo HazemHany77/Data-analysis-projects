@@ -15,12 +15,10 @@ A collection of my data analysis projects, organized by tool and topic.
 
 ## Excel
 
-| Project | Focus |
+| Project | Original workbook |
 | --- | --- |
-| [US Gun Violence Analysis](Excel/gun-violence) | Aggregate public-policy, demographic and incident trends (featured portfolio project) |
-| [Olympics Analysis](Excel/olympics) | Athlete participation, medals and demographics |
-| [African Financial Crises](Excel/african-crises) | Financial crises and historical macroeconomic dynamics |
-
-The Excel folders contain interactive web-dashboard links and exported chart data. The African Financial Crises folder also contains the original workbook.
+| [US Gun Violence Analysis](Excel/gun-violence) | Pending |
+| [Olympics Analysis](Excel/olympics) | Pending |
+| [African Financial Crises](Excel/african-crises/African%20Financial%20Crises.xlsx) | Original Excel file |
 
 See my [featured portfolio](https://github.com/HazemHany77/Portfolio) for selected projects.
