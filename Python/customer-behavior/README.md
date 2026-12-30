@@ -1,11 +1,20 @@
-# Customer Behavior Analysis
+# Customer Behavior & Segmentation
 
 **Python · Marketing analytics**  
 Customer spending patterns, campaign response, purchase channels and RFM segmentation.
 
 [🌐 Portfolio](<https://hazemhany77.github.io/Portfolio/cases/customer-behavior.html>) · [GitHub](<https://github.com/HazemHany77/Data-analysis-projects>)
 
-## 📊 Dashboard / database design
+## 📊 Customer Personality Analysis presentation
+
+[![Original PowerPoint cover](screenshots/presentation-cover.png)](Customer%20Personality%20Analysis.pdf)
+
+The original 23-slide presentation summarizes the dataset, spending patterns, campaign responsiveness, conversion, hypothesis testing, RFM segmentation and recommendations.
+
+- [Read the complete presentation (PDF)](Customer%20Personality%20Analysis.pdf)
+- [Download the original presentation (PowerPoint)](Customer%20Personality%20Analysis.pptx)
+
+## 📈 Original notebook visualization
 
 ### Notebook visualization
 

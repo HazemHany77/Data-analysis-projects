@@ -6,7 +6,8 @@ A structured collection of my project notebooks, original Excel and Power BI das
 
 ## Python
 
-- [Customer Behavior Analysis](Python/customer-behavior/README.md) — Customer spending patterns, campaign response, purchase channels and RFM segmentation.
+- [Brazilian E-commerce Analysis](Python/brazilian-ecommerce/README.md) — Olist retail transactions, revenue, delivery performance, payments and customer satisfaction.
+- [Customer Behavior & Segmentation](Python/customer-behavior/README.md) — Customer spending patterns, campaign response, purchase channels, RFM segmentation and an original 23-slide presentation.
 - [Global Economic Indicators](Python/global-economics/README.md) — A cross-country view of GDP, GNI, inflation, unemployment, fiscal balances and public revenue.
 - [HR Data Analysis](Python/hr-data/README.md) — Explores compensation, workforce structure, performance, hiring and attrition.
 - [London Housing](Python/london-housing/README.md) — Examines housing prices, sales, geographic patterns and relationships with recorded crime.
