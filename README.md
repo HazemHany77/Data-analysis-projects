@@ -1,4 +1,4 @@
-# Hazem Hany — Data Analysis Projects
+# Hazem Hany Mohamed — Data Analysis Projects
 
 A structured collection of my project notebooks, original Excel and Power BI dashboards and SQL database design.
 
