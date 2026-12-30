@@ -1,0 +1,1368 @@
+Section,Chart,Series,Category / X,Value / Y
+Overview,Systemic crisis count by country,Systemic crisis count by country,Algeria,4
+Overview,Systemic crisis count by country,Systemic crisis count by country,Angola,0
+Overview,Systemic crisis count by country,Systemic crisis count by country,Central African Republic,19
+Overview,Systemic crisis count by country,Systemic crisis count by country,Egypt,6
+Overview,Systemic crisis count by country,Systemic crisis count by country,Ivory Coast,4
+Overview,Systemic crisis count by country,Systemic crisis count by country,Kenya,13
+Overview,Systemic crisis count by country,Systemic crisis count by country,Mauritius,0
+Overview,Systemic crisis count by country,Systemic crisis count by country,Morocco,2
+Overview,Systemic crisis count by country,Systemic crisis count by country,Nigeria,10
+Overview,Systemic crisis count by country,Systemic crisis count by country,South Africa,0
+Overview,Systemic crisis count by country,Systemic crisis count by country,Tunisia,5
+Overview,Systemic crisis count by country,Systemic crisis count by country,Zambia,4
+Overview,Systemic crisis count by country,Systemic crisis count by country,Zimbabwe,15
+Overview,"Banking, currency and inflation crisis rates over time",Inflation crisis,1860-1894,0.02
+Overview,"Banking, currency and inflation crisis rates over time",Inflation crisis,1895-1924,0.11290322580645161
+Overview,"Banking, currency and inflation crisis rates over time",Inflation crisis,1925-1954,0.15384615384615385
+Overview,"Banking, currency and inflation crisis rates over time",Inflation crisis,1955-1984,0.0673854447439353
+Overview,"Banking, currency and inflation crisis rates over time",Inflation crisis,1985-2014,0.1942257217847769
+Overview,"Banking, currency and inflation crisis rates over time",Currency crisis,1860-1894,0
+Overview,"Banking, currency and inflation crisis rates over time",Currency crisis,1895-1924,0
+Overview,"Banking, currency and inflation crisis rates over time",Currency crisis,1925-1954,0.08205128205128205
+Overview,"Banking, currency and inflation crisis rates over time",Currency crisis,1955-1984,0.0889487870619946
+Overview,"Banking, currency and inflation crisis rates over time",Currency crisis,1985-2014,0.2283464566929134
+Overview,"Banking, currency and inflation crisis rates over time",Banking crisis,1860-1894,0.02
+Overview,"Banking, currency and inflation crisis rates over time",Banking crisis,1895-1924,0.016129032258064516
+Overview,"Banking, currency and inflation crisis rates over time",Banking crisis,1925-1954,0.005128205128205128
+Overview,"Banking, currency and inflation crisis rates over time",Banking crisis,1955-1984,0.03773584905660377
+Overview,"Banking, currency and inflation crisis rates over time",Banking crisis,1985-2014,0.2020997375328084
+Overview,Systemic crisis and external debt default rates over time,Systemic crisis,1860-1894,0.02
+Overview,Systemic crisis and external debt default rates over time,Systemic crisis,1895-1924,0.016129032258064516
+Overview,Systemic crisis and external debt default rates over time,Systemic crisis,1925-1954,0.005128205128205128
+Overview,Systemic crisis and external debt default rates over time,Systemic crisis,1955-1984,0.03504043126684636
+Overview,Systemic crisis and external debt default rates over time,Systemic crisis,1985-2014,0.1732283464566929
+Overview,Systemic crisis and external debt default rates over time,External debt default,1860-1894,0.1
+Overview,Systemic crisis and external debt default rates over time,External debt default,1895-1924,0
+Overview,Systemic crisis and external debt default rates over time,External debt default,1925-1954,0
+Overview,Systemic crisis and external debt default rates over time,External debt default,1955-1984,0.0862533692722372
+Overview,Systemic crisis and external debt default rates over time,External debt default,1985-2014,0.32808398950131235
+Overview,Country crisis rates (workbook treemap),Country crisis rates (workbook treemap),Algeria,0.047058823529411764
+Overview,Country crisis rates (workbook treemap),Country crisis rates (workbook treemap),Angola,0
+Overview,Country crisis rates (workbook treemap),Country crisis rates (workbook treemap),Central African Republic,0.3275862068965517
+Overview,Country crisis rates (workbook treemap),Country crisis rates (workbook treemap),Egypt,0.03870967741935484
+Overview,Country crisis rates (workbook treemap),Country crisis rates (workbook treemap),Ivory Coast,0.06349206349206349
+Overview,Country crisis rates (workbook treemap),Country crisis rates (workbook treemap),Kenya,0.19402985074626866
+Overview,Country crisis rates (workbook treemap),Country crisis rates (workbook treemap),Mauritius,0
+Overview,Country crisis rates (workbook treemap),Country crisis rates (workbook treemap),Morocco,0.02666666666666667
+Overview,Country crisis rates (workbook treemap),Country crisis rates (workbook treemap),Nigeria,0.16666666666666666
+Overview,Country crisis rates (workbook treemap),Country crisis rates (workbook treemap),South Africa,0
+Overview,Country crisis rates (workbook treemap),Country crisis rates (workbook treemap),Tunisia,0.06666666666666667
+Overview,Country crisis rates (workbook treemap),Country crisis rates (workbook treemap),Zambia,0.05555555555555555
+Overview,Country crisis rates (workbook treemap),Country crisis rates (workbook treemap),Zimbabwe,0.16666666666666666
+Crisis dynamics,Pre- vs. post-independence crises,External debt default,Pre-independence,0
+Crisis dynamics,Pre- vs. post-independence crises,External debt default,Post-independence,0.19708029197080293
+Crisis dynamics,Pre- vs. post-independence crises,Systemic crisis,Pre-independence,0.004219409282700422
+Crisis dynamics,Pre- vs. post-independence crises,Systemic crisis,Post-independence,0.09854014598540146
+Crisis dynamics,Pre- vs. post-independence crises,Domestic debt default,Pre-independence,0
+Crisis dynamics,Pre- vs. post-independence crises,Domestic debt default,Post-independence,0.051094890510948905
+Crisis dynamics,Currency crisis impact,Inflation crisis,No currency crisis,0.0780065005417118
+Crisis dynamics,Currency crisis impact,Inflation crisis,Currency crisis,0.47794117647058826
+Crisis dynamics,Currency crisis impact,Banking crisis,No currency crisis,0.07042253521126761
+Crisis dynamics,Currency crisis impact,Banking crisis,Currency crisis,0.21323529411764705
+Crisis dynamics,Systemic and banking crisis overlap,Systemic and banking crisis overlap,Banking crisis,0.926829268292683
+Crisis dynamics,Systemic and banking crisis overlap,Systemic and banking crisis overlap,No banking crisis,0.07317073170731707
+Crisis dynamics,External debt default impact,External debt default impact,No external default,0.0011148272017837235
+Crisis dynamics,External debt default impact,External debt default impact,External default,0.25308641975308643
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.052264,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.052798,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.052274,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.05168,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.051308,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.051546,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.051867,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.051867,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.051948,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.052029,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.052356,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.052029,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.050761,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.052002,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.052165,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.44903,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.49189,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.44937,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.75,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.191,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.191,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.193,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.662,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.49,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.499,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.199,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.906,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.909,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.93706,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.93706,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.93706,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.93706,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.93706,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.644,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.556,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.185,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.997,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.125,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.359,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.035,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.8345,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.7555,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.9715,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.378,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.6355,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.9165,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.1227,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.7728,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.8235,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.9363,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.7308,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.0324,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,12.1908,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,21.3919,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,22.7814,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,24.123,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,42.8925,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,52.175,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,56.1859,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,58.4139,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,60.3531,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,69.3143,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,75.3428,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,77.8196,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,79.7234,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,72.6128,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,72.6137,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,73.3799,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,71.1582,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,66.8299,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,71.1826,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,72.7309,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,74.9437,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,76.0563,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,78.1025,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,78.1487013,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,87.9706983,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.25e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.21e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.81e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.08e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.95e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.95e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.02e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.27e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.22e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.23e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.1e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.31e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.13e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.22e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.23e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.25e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.21e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.36e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.77e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.51e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.5e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.5e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.5e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.5e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.5e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.63e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.5e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.58e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.86e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.91e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.91e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.9e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.9e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.88e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.88e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.88e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.88e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.88e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.89e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.88e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.88e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.89e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.88e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.76e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.7e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.58e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.46e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.75e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.99e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.99e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.99e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.99e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.99e-08,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.8e-07,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.5e-07,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.5e-06,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.000509262,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.005692,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.201994,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.262376,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.6965,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.57992,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,16.81784,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,31.94936,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,58.66637,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,79.08149,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,85.98779,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,80.77951,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,80.26442,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,75.023,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,75.169,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,89.398,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,92.643,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,95.272,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,95.82588521,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,97.56,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,101.49,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,209.9498515,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,245.2998265,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,245.4498264,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,245.1298266,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,245.0648267,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,245.0048267,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,245.0998266,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,245.0048267,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,245.0748266,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,247.5898249,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,245.4248264,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,247.404825,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,277.9148034,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,276.0248048,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,261.2248152,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,256.0498189,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,235.4248335,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,222.2248428,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,224.2748413,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,248.4873242,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,235.2498335,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,208.9998521,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,200.9998578,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,225.7998402,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,287.3997967,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,336.2497621,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,417.3747047,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,479.5996607,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,378.0497326,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,322.7497717,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,266.9998111,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,302.9497857,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,289.3997953,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,256.4498186,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,258.9998168,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,275.3248052,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,294.7747915,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,534.5996218,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,489.9996534,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,523.6996296,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,598.8095764,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,562.2096023,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,652.9534143,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,704.9511016,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,744.3061387,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,625.4953752,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,519.3642122,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,481.5777109,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,556.0371281,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,498.0690964,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,445.5926907,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,471.3350578,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,455.3359711,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,490.9122886,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,506.9611253,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,497.1631044,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,475.6413603,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,540.2825138,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,278,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,264,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,255.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,238,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,222,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,220,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,247,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,236,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,243.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,205,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,221,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,290,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,352,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,450,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,486.5,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,380,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,319,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,277,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,310,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,305,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,267,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,265,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,278,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,297,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,540,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,495,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,525.7,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,616,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,576,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20661157,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20661157,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20661157,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20661157,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20661157,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20661157,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20661157,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20661157,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20661157,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1967,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.196,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1978,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1984,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.197,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.198,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1941,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1983,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1955,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1967,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1981,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.201,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1998,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1998,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2003,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1991,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2007,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1987,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2005,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2003,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.201,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1993,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1983,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.199,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1971,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1976,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1986,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1985,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1951,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1975,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1988,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2009,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1994,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.201,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2003,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2006,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1994,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1995,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1996,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1998,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2007,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1996,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.206,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2049,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2049,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2042,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2554,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2787,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2343,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2112,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2244,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2074,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2008,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2011,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1998,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.201,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1998,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2008,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.289,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2975,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1906,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1971,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1979,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1987,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1952,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2088,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2481,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2416,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2416,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2416,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2416,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2416,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2416,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2416,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2416,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2416,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3484,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3484,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3484,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3484,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3484,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3484,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3484,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3484,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3509,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3509,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3509,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3509,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3509,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4348,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4348,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4348,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4348,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4348,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4348,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4348,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4348,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4348,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4348,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4348,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4348,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3913,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3913,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3913,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3913,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3913,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.7,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.699999999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.699999999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.699999999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.699999999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.7,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.7,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.7,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.7,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.7,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.1,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.33221,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.33861,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.3718,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.391,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.39,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.388,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.388,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.388,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.405,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.69,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.49,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.1532,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.1314,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.7322,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.7036,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.5038,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.5041,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.4754,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.7926,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.0169,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.3057,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.94,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.15,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.9582,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.9582,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1428,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1428,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1428,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1428,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.9,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.9471,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1588,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.3276,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.568499999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,10.2862,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,12.7249,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,13.7959,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,15.7813,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,16.2843,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,16.0422,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,16.5149,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,18.5994,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,21.601,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,24.0841,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,28.0741,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,36.2163,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,68.1631,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,44.8389,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,55.9389,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,55.0211,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,62.6778,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,61.9056,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,72.9306,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,78.0361,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,78.6,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,77.0722,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,76.1389,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,77.3444,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,72.3667,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,69.3967,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,62.675,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,77.71111111,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,75.82,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,80.75194444,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,85.0681,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,86.0008,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,86.31,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,89.35,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.3085,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.3085,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.7619,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.7619,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.79201,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.74495,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.74292,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.78754,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.75544,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.78651,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.66297,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.75764,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.76189,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.75544,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.74816,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.75764,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.76768,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.77879,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.75714,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.77862,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.541,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.59189,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.55392,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.57016,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.22362,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.6783,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.7392,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.6774,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.5892,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.639,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.3503,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.921,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.5855,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.8349,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,10.3293,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,10.8605,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,12.7233,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,15.6033,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,14.31,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,13.1367,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,12.1752,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,13.8337,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,14.996,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,14.322,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,14.7939,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,16.998,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,18.6558,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,17.8626,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,17.6641,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,17.9715,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,22.265,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,24.7835,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,25.468,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,27.8817,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,30.3942,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,29.1968,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,26.0877,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,28.2044,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,30.6666,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,34.3368,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,28.2162,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,31.7555,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,30.2905,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,30.39,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,29.33,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,30.52,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,30.12512987,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,31.7374584,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.917,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.917,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.75,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.5674,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.5657,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.2228,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.2228,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.2228,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.197,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5824,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5824,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5824,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5824,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5824,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5824,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5824,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5875,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.2958,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.908,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.0605,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.0605,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.0241,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.0226,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.0226,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.0235,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.0265,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.0276,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.0409,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.0493,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.0269,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.76,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.5569,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.8851,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.1548,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.8379,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.2041,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.32,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.88645,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.7388,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.334149999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.333349999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.267549999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.060999999,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,9.551199999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,9.621299999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.7117,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.8003,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.2106,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.1218,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.0429,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.1499,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,9.0487,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,9.6512,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.9596,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.4689,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.7995,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,9.7141,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,9.2551,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,10.087,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,10.619,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,11.56,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,10.167,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.7499,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.2177,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,9.2494,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.4566,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.7132,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.0982,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.8601,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.3569,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.5772,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.4335,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.15,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.82,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.657894999,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.616218881,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.614665929,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.631074088,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.651380928,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.64808814,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.570613409,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.544454729,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.636902109,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.670241287,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.748559024,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.808276754,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.99960016,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.316749585,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.140786749,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.353319058,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.651109411,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,9.00090009,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,19.64636542,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,21.88183807,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,21.99736032,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,21.88662727,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,21.8861,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,21.886,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,21.886,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,97.95,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,109.55,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,112.95,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,126.4,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,136.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,132.35,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,129,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,128.27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,117.968,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,132.5625,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,149.581,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,150.6617,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,158.267,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,155.27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,155.2,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,155.25,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2061,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2045,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2049,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2047,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20455,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20485,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2053,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20405,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2052,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2049,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2048,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2051,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20485,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20485,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.18925,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2063,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20965,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20985,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2098,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20985,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2532,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2406,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.21695,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.21295,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.21295,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20575,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2056,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2065,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2065,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2065,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2065,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2065,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2084,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.19635,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.1963,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.20385,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2008,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.202,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2012,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.21565,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.25125,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.25125,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.25125,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.25125,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.25125,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2497,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.2497,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3077,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.28985,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.31745,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.35715,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.35715,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.35715,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.35715,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.35715,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.35715,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.35715,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3568,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3554,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.35555,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3557,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3557,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3557,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3573,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3576,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3571,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3571,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.7093,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.7119,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.7149,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.7131,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.696,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.7394,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.6667,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.6678,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.6725,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.8673,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.8681,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.8684,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.8244,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.745378653,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.956571648,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.076310408,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.221896383,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.984914649,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.557544764,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.183406114,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.929943067,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.377725468,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.536011361,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.562525625,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.743032697,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.053,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.3975,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.5435,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.6475,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.6825,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.8675,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.86,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.1545,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.5685,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,12.1265,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.64,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.64,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.63,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.325,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.97,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.81,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,9.305,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.38,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.6316,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.1429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.50115,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,10.48985,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,49.189,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,44.937,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,129.831,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,50,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,55.355,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,55.191,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,119.3,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,119.3,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,119.3,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,214.34,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,349.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,349.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,349.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,349.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,349.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,349.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,349.5,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,350,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4197,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.42,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.42,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.42,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.42,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.42,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.42,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.52,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.52,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.52,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.52,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.52,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.52,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.48,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.475,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.3865,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.425,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4712,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.5587,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.4275,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.46,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.405,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.418699999,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.515649999,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.615749999,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.7271,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.8666,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.75695,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.8402,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.77785,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.89845,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.9046,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.83675,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.8645,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.95065,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.0466,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.9912,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.9508,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.9985,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.1475,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.101,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.2525,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.3853,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.4683,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.3341,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.2083,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.1994,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.3634,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.2971,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.2207,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.3099,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.3173,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.4379,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.4993,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.5506,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.653095696,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.862411798,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0004976,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0004976,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0004968,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0004968,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0004958,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.000496,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007142,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.000714,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.000719,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007118,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007116,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.000718,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007136,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.000718,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.000712,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007138,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007144,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007134,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007122,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007136,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.000715,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007168,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007136,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007168,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007104,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007168,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007126,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007141,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007143,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007143,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0006429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0006429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0006429,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007934,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007589,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007862,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0007775,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0008031,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.00088,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0009285,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.001236,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.002105,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.00563,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.01448,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0077,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0095,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.01841,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.0459,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.08733,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.31496,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.561,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.699,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.978,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.287,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.44,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.425,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.76,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.45,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.735,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.5,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.4,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.6,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.34,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.41722,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.83,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.83226,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.631,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.7899,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.11398,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.1466133,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.52,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.3856,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.81e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.34e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.59e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.1e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.12e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.1e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.12e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.93e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.1e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.91e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.04e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.06e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.08e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.28e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.09e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.96e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.96e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.96e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.96e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.96e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.96e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.96e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.96e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,4.96e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.18e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.1e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.12e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.15e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.11e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.14e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.16e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.71e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.52e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.06e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.49e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.25e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.19e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.47e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.75e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.74e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.31e-27,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.23e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.39e-27,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.11e-26,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.45e-26,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.63e-26,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.68e-26,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.6e-26,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.93e-26,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.22e-26,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,2.61e-26,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.04e-26,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.37e-26,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,6.81e-26,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.38e-26,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,9.31e-26,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.08e-25,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.83e-25,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.71e-25,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3.72e-25,0
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.5e-25,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.51e-25,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.5e-25,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,7.95e-24,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,5.6e-23,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,8.46e-22,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,3e-19,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,1.9e-16,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,0.002,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,354.8,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,378.2,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,361.9,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,361.9,1
+Crisis dynamics,USD exchange vs. external debt default,sovereign_external_debt_default,361.9,1
+Crisis dynamics,GDP-weighted external debt default,GDP-weighted external debt default,No external default,0
+Crisis dynamics,GDP-weighted external debt default,GDP-weighted external debt default,External default,0.04185185185185184
+Exploratory data analysis,USD exchange rate,USD exchange rate,1940,0.917
+Exploratory data analysis,USD exchange rate,USD exchange rate,1941,0.917
+Exploratory data analysis,USD exchange rate,USD exchange rate,1942,0.75
+Exploratory data analysis,USD exchange rate,USD exchange rate,1943,0.5
+Exploratory data analysis,USD exchange rate,USD exchange rate,1944,0.5674
+Exploratory data analysis,USD exchange rate,USD exchange rate,1945,0.5657
+Exploratory data analysis,USD exchange rate,USD exchange rate,1946,1.2228
+Exploratory data analysis,USD exchange rate,USD exchange rate,1947,1.2228
+Exploratory data analysis,USD exchange rate,USD exchange rate,1948,1.2228
+Exploratory data analysis,USD exchange rate,USD exchange rate,1949,2.197
+Exploratory data analysis,USD exchange rate,USD exchange rate,1950,3.5824
+Exploratory data analysis,USD exchange rate,USD exchange rate,1951,3.5824
+Exploratory data analysis,USD exchange rate,USD exchange rate,1952,3.5824
+Exploratory data analysis,USD exchange rate,USD exchange rate,1953,3.5824
+Exploratory data analysis,USD exchange rate,USD exchange rate,1954,3.5824
+Exploratory data analysis,USD exchange rate,USD exchange rate,1955,3.5824
+Exploratory data analysis,USD exchange rate,USD exchange rate,1956,3.5824
+Exploratory data analysis,USD exchange rate,USD exchange rate,1957,3.5875
+Exploratory data analysis,USD exchange rate,USD exchange rate,1958,4.2958
+Exploratory data analysis,USD exchange rate,USD exchange rate,1959,4.908
+Exploratory data analysis,USD exchange rate,USD exchange rate,1960,5.0605
+Exploratory data analysis,USD exchange rate,USD exchange rate,1961,5.0605
+Exploratory data analysis,USD exchange rate,USD exchange rate,1962,5.0241
+Exploratory data analysis,USD exchange rate,USD exchange rate,1963,5.0226
+Exploratory data analysis,USD exchange rate,USD exchange rate,1964,5.0226
+Exploratory data analysis,USD exchange rate,USD exchange rate,1965,5.0235
+Exploratory data analysis,USD exchange rate,USD exchange rate,1966,5.0265
+Exploratory data analysis,USD exchange rate,USD exchange rate,1967,5.0276
+Exploratory data analysis,USD exchange rate,USD exchange rate,1968,5.0409
+Exploratory data analysis,USD exchange rate,USD exchange rate,1969,5.0493
+Exploratory data analysis,USD exchange rate,USD exchange rate,1970,5.0269
+Exploratory data analysis,USD exchange rate,USD exchange rate,1971,4.76
+Exploratory data analysis,USD exchange rate,USD exchange rate,1972,4.5569
+Exploratory data analysis,USD exchange rate,USD exchange rate,1973,3.8851
+Exploratory data analysis,USD exchange rate,USD exchange rate,1974,4.1548
+Exploratory data analysis,USD exchange rate,USD exchange rate,1975,3.8379
+Exploratory data analysis,USD exchange rate,USD exchange rate,1976,4.2041
+Exploratory data analysis,USD exchange rate,USD exchange rate,1977,4.32
+Exploratory data analysis,USD exchange rate,USD exchange rate,1978,3.88645
+Exploratory data analysis,USD exchange rate,USD exchange rate,1979,3.7388
+Exploratory data analysis,USD exchange rate,USD exchange rate,1980,4.334149999
+Exploratory data analysis,USD exchange rate,USD exchange rate,1981,5.333349999
+Exploratory data analysis,USD exchange rate,USD exchange rate,1982,6.267549999
+Exploratory data analysis,USD exchange rate,USD exchange rate,1983,8.060999999
+Exploratory data analysis,USD exchange rate,USD exchange rate,1984,9.551199999
+Exploratory data analysis,USD exchange rate,USD exchange rate,1985,9.621299999
+Exploratory data analysis,USD exchange rate,USD exchange rate,1986,8.7117
+Exploratory data analysis,USD exchange rate,USD exchange rate,1987,7.8003
+Exploratory data analysis,USD exchange rate,USD exchange rate,1988,8.2106
+Exploratory data analysis,USD exchange rate,USD exchange rate,1989,8.1218
+Exploratory data analysis,USD exchange rate,USD exchange rate,1990,8.0429
+Exploratory data analysis,USD exchange rate,USD exchange rate,1991,8.1499
+Exploratory data analysis,USD exchange rate,USD exchange rate,1992,9.0487
+Exploratory data analysis,USD exchange rate,USD exchange rate,1993,9.6512
+Exploratory data analysis,USD exchange rate,USD exchange rate,1994,8.9596
+Exploratory data analysis,USD exchange rate,USD exchange rate,1995,8.4689
+Exploratory data analysis,USD exchange rate,USD exchange rate,1996,8.7995
+Exploratory data analysis,USD exchange rate,USD exchange rate,1997,9.7141
+Exploratory data analysis,USD exchange rate,USD exchange rate,1998,9.2551
+Exploratory data analysis,USD exchange rate,USD exchange rate,1999,10.087
+Exploratory data analysis,USD exchange rate,USD exchange rate,2000,10.619
+Exploratory data analysis,USD exchange rate,USD exchange rate,2001,11.56
+Exploratory data analysis,USD exchange rate,USD exchange rate,2002,10.167
+Exploratory data analysis,USD exchange rate,USD exchange rate,2003,8.7499
+Exploratory data analysis,USD exchange rate,USD exchange rate,2004,8.2177
+Exploratory data analysis,USD exchange rate,USD exchange rate,2005,9.2494
+Exploratory data analysis,USD exchange rate,USD exchange rate,2006,8.4566
+Exploratory data analysis,USD exchange rate,USD exchange rate,2007,7.7132
+Exploratory data analysis,USD exchange rate,USD exchange rate,2008,8.0982
+Exploratory data analysis,USD exchange rate,USD exchange rate,2009,7.8601
+Exploratory data analysis,USD exchange rate,USD exchange rate,2010,8.3569
+Exploratory data analysis,USD exchange rate,USD exchange rate,2011,8.5772
+Exploratory data analysis,USD exchange rate,USD exchange rate,2012,8.4335
+Exploratory data analysis,USD exchange rate,USD exchange rate,2013,8.15
+Exploratory data analysis,USD exchange rate,USD exchange rate,2014,8.82
+Exploratory data analysis,Inflation CPI,Inflation CPI,1940,25
+Exploratory data analysis,Inflation CPI,Inflation CPI,1941,32
+Exploratory data analysis,Inflation CPI,Inflation CPI,1942,38.19
+Exploratory data analysis,Inflation CPI,Inflation CPI,1943,28.51
+Exploratory data analysis,Inflation CPI,Inflation CPI,1944,34.81
+Exploratory data analysis,Inflation CPI,Inflation CPI,1945,18.99
+Exploratory data analysis,Inflation CPI,Inflation CPI,1946,56.76
+Exploratory data analysis,Inflation CPI,Inflation CPI,1947,57.47
+Exploratory data analysis,Inflation CPI,Inflation CPI,1948,40.15
+Exploratory data analysis,Inflation CPI,Inflation CPI,1949,23
+Exploratory data analysis,Inflation CPI,Inflation CPI,1950,1.63
+Exploratory data analysis,Inflation CPI,Inflation CPI,1951,23.2
+Exploratory data analysis,Inflation CPI,Inflation CPI,1952,5.19
+Exploratory data analysis,Inflation CPI,Inflation CPI,1953,-1.23
+Exploratory data analysis,Inflation CPI,Inflation CPI,1954,2.5
+Exploratory data analysis,Inflation CPI,Inflation CPI,1955,5.86
+Exploratory data analysis,Inflation CPI,Inflation CPI,1956,5.71
+Exploratory data analysis,Inflation CPI,Inflation CPI,1957,2.32
+Exploratory data analysis,Inflation CPI,Inflation CPI,1958,4.38
+Exploratory data analysis,Inflation CPI,Inflation CPI,1959,-2.17
+Exploratory data analysis,Inflation CPI,Inflation CPI,1960,2.22
+Exploratory data analysis,Inflation CPI,Inflation CPI,1961,2.28
+Exploratory data analysis,Inflation CPI,Inflation CPI,1962,5.41
+Exploratory data analysis,Inflation CPI,Inflation CPI,1963,5.74
+Exploratory data analysis,Inflation CPI,Inflation CPI,1964,4.23
+Exploratory data analysis,Inflation CPI,Inflation CPI,1965,2.48
+Exploratory data analysis,Inflation CPI,Inflation CPI,1966,-0.23
+Exploratory data analysis,Inflation CPI,Inflation CPI,1967,-1.13
+Exploratory data analysis,Inflation CPI,Inflation CPI,1968,1.14
+Exploratory data analysis,Inflation CPI,Inflation CPI,1969,1.69
+Exploratory data analysis,Inflation CPI,Inflation CPI,1970,1.92
+Exploratory data analysis,Inflation CPI,Inflation CPI,1971,4.4
+Exploratory data analysis,Inflation CPI,Inflation CPI,1972,3.21
+Exploratory data analysis,Inflation CPI,Inflation CPI,1973,7.19
+Exploratory data analysis,Inflation CPI,Inflation CPI,1974,15.98
+Exploratory data analysis,Inflation CPI,Inflation CPI,1975,7.01
+Exploratory data analysis,Inflation CPI,Inflation CPI,1976,10.97
+Exploratory data analysis,Inflation CPI,Inflation CPI,1977,10.81
+Exploratory data analysis,Inflation CPI,Inflation CPI,1978,9.72
+Exploratory data analysis,Inflation CPI,Inflation CPI,1979,8.65
+Exploratory data analysis,Inflation CPI,Inflation CPI,1980,9.41
+Exploratory data analysis,Inflation CPI,Inflation CPI,1981,12.49
+Exploratory data analysis,Inflation CPI,Inflation CPI,1982,10.53
+Exploratory data analysis,Inflation CPI,Inflation CPI,1983,6.21
+Exploratory data analysis,Inflation CPI,Inflation CPI,1984,12.45
+Exploratory data analysis,Inflation CPI,Inflation CPI,1985,7.73
+Exploratory data analysis,Inflation CPI,Inflation CPI,1986,8.73
+Exploratory data analysis,Inflation CPI,Inflation CPI,1987,2.7
+Exploratory data analysis,Inflation CPI,Inflation CPI,1988,2.37
+Exploratory data analysis,Inflation CPI,Inflation CPI,1989,3.14
+Exploratory data analysis,Inflation CPI,Inflation CPI,1990,6.03
+Exploratory data analysis,Inflation CPI,Inflation CPI,1991,8.99
+Exploratory data analysis,Inflation CPI,Inflation CPI,1992,5.74
+Exploratory data analysis,Inflation CPI,Inflation CPI,1993,5.18
+Exploratory data analysis,Inflation CPI,Inflation CPI,1994,5.14
+Exploratory data analysis,Inflation CPI,Inflation CPI,1995,6.12
+Exploratory data analysis,Inflation CPI,Inflation CPI,1996,2.99
+Exploratory data analysis,Inflation CPI,Inflation CPI,1997,1.04
+Exploratory data analysis,Inflation CPI,Inflation CPI,1998,2.74
+Exploratory data analysis,Inflation CPI,Inflation CPI,1999,0.69
+Exploratory data analysis,Inflation CPI,Inflation CPI,2000,1.92
+Exploratory data analysis,Inflation CPI,Inflation CPI,2001,0.61
+Exploratory data analysis,Inflation CPI,Inflation CPI,2002,2.78
+Exploratory data analysis,Inflation CPI,Inflation CPI,2003,1.16
+Exploratory data analysis,Inflation CPI,Inflation CPI,2004,1.49
+Exploratory data analysis,Inflation CPI,Inflation CPI,2005,0.98
+Exploratory data analysis,Inflation CPI,Inflation CPI,2006,3.28
+Exploratory data analysis,Inflation CPI,Inflation CPI,2007,2.04
+Exploratory data analysis,Inflation CPI,Inflation CPI,2008,3.89
+Exploratory data analysis,Inflation CPI,Inflation CPI,2009,0.97
+Exploratory data analysis,Inflation CPI,Inflation CPI,2010,0.99
+Exploratory data analysis,Inflation CPI,Inflation CPI,2011,0.91
+Exploratory data analysis,Inflation CPI,Inflation CPI,2012,1.29
+Exploratory data analysis,Inflation CPI,Inflation CPI,2013,1.88
+Exploratory data analysis,Inflation CPI,Inflation CPI,2014,0.44
+Exploratory data analysis,Systemic crisis,Systemic crisis,Central African Republic,0.3275862068965517
+Exploratory data analysis,Systemic crisis,Systemic crisis,Kenya,0.19402985074626866
+Exploratory data analysis,Systemic crisis,Systemic crisis,Nigeria,0.16666666666666666
+Exploratory data analysis,Systemic crisis,Systemic crisis,Zimbabwe,0.16666666666666666
+Exploratory data analysis,Systemic crisis,Systemic crisis,Tunisia,0.06666666666666667
+Exploratory data analysis,Systemic crisis,Systemic crisis,Ivory Coast,0.06349206349206349
+Exploratory data analysis,Systemic crisis,Systemic crisis,Zambia,0.05555555555555555
+Exploratory data analysis,Systemic crisis,Systemic crisis,Algeria,0.047058823529411764
+Exploratory data analysis,Systemic crisis,Systemic crisis,Egypt,0.03870967741935484
+Exploratory data analysis,Systemic crisis,Systemic crisis,Morocco,0.02666666666666667
+Exploratory data analysis,Systemic crisis,Systemic crisis,Angola,0
+Exploratory data analysis,Systemic crisis,Systemic crisis,South Africa,0
+Exploratory data analysis,Systemic crisis,Systemic crisis,Mauritius,0
+Exploratory data analysis,Domestic vs. external debt,Average of domestic debt in default,Central African Republic,0
+Exploratory data analysis,Domestic vs. external debt,Average of domestic debt in default,Ivory Coast,0
+Exploratory data analysis,Domestic vs. external debt,Average of domestic debt in default,Zimbabwe,0.3333333333333333
+Exploratory data analysis,Domestic vs. external debt,Average of domestic debt in default,Angola,0.15584415584415584
+Exploratory data analysis,Domestic vs. external debt,Average of domestic debt in default,Zambia,0
+Exploratory data analysis,Domestic vs. external debt,Average of domestic debt in default,Nigeria,0
+Exploratory data analysis,Domestic vs. external debt,Average of domestic debt in default,Tunisia,0
+Exploratory data analysis,Domestic vs. external debt,Average of domestic debt in default,Kenya,0
+Exploratory data analysis,Domestic vs. external debt,Average of domestic debt in default,Morocco,0
+Exploratory data analysis,Domestic vs. external debt,Average of domestic debt in default,Algeria,0
+Exploratory data analysis,Domestic vs. external debt,Average of domestic debt in default,South Africa,0
+Exploratory data analysis,Domestic vs. external debt,Average of domestic debt in default,Egypt,0
+Exploratory data analysis,Domestic vs. external debt,Average of domestic debt in default,Mauritius,0
+Exploratory data analysis,Domestic vs. external debt,Average of sovereign external debt default,Central African Republic,0.5689655172413793
+Exploratory data analysis,Domestic vs. external debt,Average of sovereign external debt default,Ivory Coast,0.4603174603174603
+Exploratory data analysis,Domestic vs. external debt,Average of sovereign external debt default,Zimbabwe,0.3333333333333333
+Exploratory data analysis,Domestic vs. external debt,Average of sovereign external debt default,Angola,0.16883116883116883
+Exploratory data analysis,Domestic vs. external debt,Average of sovereign external debt default,Zambia,0.16666666666666666
+Exploratory data analysis,Domestic vs. external debt,Average of sovereign external debt default,Nigeria,0.15
+Exploratory data analysis,Domestic vs. external debt,Average of sovereign external debt default,Tunisia,0.09333333333333334
+Exploratory data analysis,Domestic vs. external debt,Average of sovereign external debt default,Kenya,0.08955223880597014
+Exploratory data analysis,Domestic vs. external debt,Average of sovereign external debt default,Morocco,0.08
+Exploratory data analysis,Domestic vs. external debt,Average of sovereign external debt default,Algeria,0.07058823529411765
+Exploratory data analysis,Domestic vs. external debt,Average of sovereign external debt default,South Africa,0.043859649122807015
+Exploratory data analysis,Domestic vs. external debt,Average of sovereign external debt default,Egypt,0.03870967741935484
+Exploratory data analysis,Domestic vs. external debt,Average of sovereign external debt default,Mauritius,0
+Exploratory data analysis,GDP weight,GDP weight,Algeria,0.01623529411764706
+Exploratory data analysis,GDP weight,GDP weight,South Africa,0.015789473684210523
+Exploratory data analysis,GDP weight,GDP weight,Egypt,0.015483870967741935
+Exploratory data analysis,GDP weight,GDP weight,Morocco,0.0104
+Exploratory data analysis,GDP weight,GDP weight,Tunisia,0.0056
+Exploratory data analysis,GDP weight,GDP weight,Nigeria,0
+Exploratory data analysis,GDP weight,GDP weight,Central African Republic,0
+Exploratory data analysis,GDP weight,GDP weight,Zambia,0
+Exploratory data analysis,GDP weight,GDP weight,Angola,0
+Exploratory data analysis,GDP weight,GDP weight,Ivory Coast,0
+Exploratory data analysis,GDP weight,GDP weight,Zimbabwe,0
+Exploratory data analysis,GDP weight,GDP weight,Kenya,0
+Exploratory data analysis,GDP weight,GDP weight,Mauritius,0
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of Banking crisis binary,Algeria,0.047058823529411764
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of Banking crisis binary,Angola,0.09090909090909091
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of Banking crisis binary,Central African Republic,0.3275862068965517
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of Banking crisis binary,Egypt,0.07096774193548387
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of Banking crisis binary,Ivory Coast,0.06349206349206349
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of Banking crisis binary,Kenya,0.11940298507462686
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of Banking crisis binary,Mauritius,0.014705882352941176
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of Banking crisis binary,Morocco,0.02666666666666667
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of Banking crisis binary,Nigeria,0.18333333333333332
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of Banking crisis binary,South Africa,0.02631578947368421
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of Banking crisis binary,Tunisia,0.06666666666666667
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of Banking crisis binary,Zambia,0.05555555555555555
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of Banking crisis binary,Zimbabwe,0.16666666666666666
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of inflation crises,Algeria,0.16470588235294117
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of inflation crises,Angola,0.33766233766233766
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of inflation crises,Central African Republic,0.034482758620689655
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of inflation crises,Egypt,0.07096774193548387
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of inflation crises,Ivory Coast,0.06349206349206349
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of inflation crises,Kenya,0.05970149253731343
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of inflation crises,Mauritius,0.08823529411764706
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of inflation crises,Morocco,0.13333333333333333
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of inflation crises,Nigeria,0.2
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of inflation crises,South Africa,0.008771929824561403
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of inflation crises,Tunisia,0.10666666666666667
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of inflation crises,Zambia,0.2777777777777778
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of inflation crises,Zimbabwe,0.2111111111111111
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of currency crises,Algeria,0.10588235294117647
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of currency crises,Angola,0.2597402597402597
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of currency crises,Central African Republic,0.034482758620689655
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of currency crises,Egypt,0.05161290322580645
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of currency crises,Ivory Coast,0.015873015873015872
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of currency crises,Kenya,0.13432835820895522
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of currency crises,Mauritius,0.07352941176470588
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of currency crises,Morocco,0.10666666666666667
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of currency crises,Nigeria,0.16666666666666666
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of currency crises,South Africa,0.13157894736842105
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of currency crises,Tunisia,0.12
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of currency crises,Zambia,0.2638888888888889
+Exploratory data analysis,"Banking, inflation and currency crisis",Average of currency crises,Zimbabwe,0.23333333333333334
